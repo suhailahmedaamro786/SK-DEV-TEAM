@@ -37,7 +37,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     title: 'D-Pizza Storefront & Ordering',
     category: 'E-Commerce',
     badgeCat: 'E-Commerce & Ordering',
-    bannerImg: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBCqdg4tXYIkNzs1nJ-mX7Qj0KwbVDtV02gjZK5IRZzDw4na79qp_HoaEFcknen-rwrO4xMZ3jJslf1z3Yz8pXbqeUmrIE0LxAJkOOxSXHXKNgIa6vnvV15nkyFQIjZ6PJdY1aN2PhIMYAn2VCtM2yvSplqq2-sY6WkjPl7TDUVXDfytSsH7i9Us6MUrwBq8NwjvV5v0MnK5_vE_UttJidwZQxM7pm3YhLanwZwRce94x8o5WLddUKl',
+    bannerImg: 'https://image.thum.io/get/width/1200/crop/760/https://www.d-pizza.shop/',
     liveUrl: 'https://www.d-pizza.shop/',
     client: 'Artisanal Dining Brand',
     sla: '99.98% Uptime',
@@ -231,4 +231,25 @@ export const PROJECTS_DATA: ProjectItem[] = [
     order: 8,
     tags: ['Education', 'School Hub', 'Responsive Design', 'Dadu', 'Noble School']
   }
+  {
+    id: 'aspire-health-international',
+    title: 'Aspire Health International',
+    category: 'Healthcare & Wellness',
+    badgeCat: 'Healthcare Website',
+    bannerImg: 'https://image.thum.io/get/width/1200/crop/760/https://aspire-health-international.vercel.app/',
+    liveUrl: 'https://aspire-health-international.vercel.app/',
+    client: 'Aspire Health International',
+    sla: 'Live Demo',
+    latency: 'Open website',
+    desc: 'A healthcare-focused digital platform presenting Aspire Health International online.',
+    deliverables: [
+      'Healthcare brand website presentation',
+      'Responsive browsing experience across desktop and mobile',
+      'Direct access to the live website'
+    ],
+    stack: ['Web Design', 'Responsive UI'],
+    date: '2026-12',
+    order: 9,
+    tags: ['Healthcare', 'Health', 'International', 'Responsive Design']
+  },
 ];

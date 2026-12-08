@@ -37,7 +37,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     title: 'D-Pizza Storefront & Ordering',
     category: 'E-Commerce',
     badgeCat: 'E-Commerce & Ordering',
-    bannerImg: 'https://image.thum.io/get/width/1200/crop/760/https://www.d-pizza.shop/',
+    bannerImg: '/images/d-pizza.png',
     liveUrl: 'https://www.d-pizza.shop/',
     client: 'Artisanal Dining Brand',
     sla: '99.98% Uptime',
